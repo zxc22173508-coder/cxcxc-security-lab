@@ -1,0 +1,13 @@
+# 這組服務的專案名稱：容器、網路名稱都會帶 cxcxc
+name: cxcxc
+
+services:
+  # 公司部落格：用 Quartz 建成靜態網頁，再交給 nginx 送出
+  cxcxc-web:
+    build:
+      context: ..
+      dockerfile: solution/web/Dockerfile
+    image: cxcxc-web
+    container_name: cxcxc-web
+    ports:
+      - "8080:80"        # 主機 8080 → 容器 80

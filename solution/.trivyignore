@@ -1,0 +1,2 @@
+# 經評估：改用 nginx-unprivileged:alpine 會引入上百個系統套件漏洞，風險更高，因此維持官方 alpine 映像檔
+DS-0002
