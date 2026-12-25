@@ -1,0 +1,2 @@
+# 改用無 root 映像檔（nginx-unprivileged:alpine）漏洞反而超過百個，暫緩切換待上游收斂
+DS-0002
